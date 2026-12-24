@@ -90,3 +90,11 @@ The graph shows CPU rising above the 70% line, and the status bar shows the chan
 ## Cleanup
 
 Terminate the instance, then delete the alarm, SNS topic and log group.
+
+## Author
+
+**Vigneshwar** Talla – https://github.com/tallavigneshwar
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
